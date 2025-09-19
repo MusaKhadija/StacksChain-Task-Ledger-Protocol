@@ -67,4 +67,9 @@ plan:
             emulated-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
             path: contracts/task-storage.clar
             clarity-version: 3
+        - emulated-contract-publish:
+            contract-name: task-rewards
+            emulated-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
+            path: contracts/task-rewards.clar
+            clarity-version: 3
       epoch: "3.2"

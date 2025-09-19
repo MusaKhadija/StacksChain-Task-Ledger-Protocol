@@ -9,6 +9,10 @@ cache_dir = "./.cache"
 path = "contracts/task-storage.clar"
 epoch = "latest"
 
+[contracts.task-rewards]
+path = "contracts/task-rewards.clar"
+epoch = "latest"
+
 # [contracts.counter]
 # path = "contracts/counter.clar"
 # epoch = "latest"
